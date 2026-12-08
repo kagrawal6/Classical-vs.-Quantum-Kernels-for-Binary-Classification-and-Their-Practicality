@@ -55,11 +55,11 @@ figures/                  all figures
 
 ## Setup
 
-Tested with Python 3.13 on macOS. Python 3.11+ should work.
+Tested with Python 3.12 and 3.13 on macOS. Use **Python 3.12 or 3.13** (the pinned wheels may not install on newer releases such as 3.14).
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python3.12 -m venv .venv        # or python3.13
+source .venv/bin/activate       # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 

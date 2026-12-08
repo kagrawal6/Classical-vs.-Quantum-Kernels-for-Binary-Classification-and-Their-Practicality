@@ -19,9 +19,9 @@ Parts (results/bandwidth_study/<part>.csv, figure figures/bandwidth_study.png):
 
 Usage: python scripts/design/bandwidth_study.py [--parts grid settings shots] [--seeds 5]
 
-Summary: Shows why 0.05 workds (kernel becomes like RBF-like), whether 0.05
-still holds at other qubit and reps settings. It also show why the hardware run used 0.25 (with
-only 8 training points and a fixed C = 1 (C: control how strictly it fits the training data), 0.05 predicts one class for almost everything)
+Summary: Shows why 0.05 works (kernel becomes RBF-like), whether 0.05 still
+holds at other qubit and reps settings, and why the hardware run used 0.25
+(with only 8 training points and a fixed C=1, 0.05 predicts one class for almost everything).
 """
 import argparse
 import sys

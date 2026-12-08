@@ -20,8 +20,8 @@ Useful options:
 Output: results/<sweep>.csv (appends). Runs already in the CSV are skipped,
 so an interrupted sweep can simply be restarted.
 
-Summary: the main runner file. It takees one sweep (baseline, features, train_size, params or shots) and 
-runs every dataset x model x setting x 5 seeds and appends one row per run to a CSV
+Summary: the main runner file. It takes one sweep (baseline, features, train_size, params or shots) and
+runs every dataset x model x setting x 5 seeds and appends one row per run to a CSV.
 """
 
 import argparse

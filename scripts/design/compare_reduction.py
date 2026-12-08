@@ -7,7 +7,7 @@ pool, so the fixed test set is never used to make this choice.
 Result (Nov 24): PCA fit on the pool matched or beat the others on both
 datasets, so all experiments use it. Usage: python scripts/design/compare_reduction.py
 
-Summary: PCA vs feature selection (SelectKBest). Result: PCA is betweer, thus every experiment uses it
+Summary: PCA vs feature selection (SelectKBest). Result: PCA is better, thus every experiment uses it.
 """
 import sys
 from pathlib import Path

@@ -5,7 +5,7 @@
 Usage:  python scripts/experiments/summarize.py results/baseline.csv
 Writes results/summary_<name>.csv and prints the main columns.
 
-Summary: It turns a results CSVB into mean +- std over seeds for each setting
+Summary: It turns a results CSV into mean ± std over seeds for each setting.
 """
 
 import sys
